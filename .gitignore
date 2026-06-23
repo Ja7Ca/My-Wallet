@@ -1,0 +1,58 @@
+# ─── Dependencies ───────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ─── Expo ───────────────────────────────────────────────────────
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# ─── Native build output (hasil prebuild/EAS — di-generate ulang) ─
+/android/
+/ios/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# ─── Metro ──────────────────────────────────────────────────────
+.metro-health-check*
+.metro-cache/
+
+# ─── Environment & secrets ──────────────────────────────────────
+.env
+.env.*
+!.env.example
+google-services.json
+GoogleService-Info.plist
+
+# ─── Build / cache ──────────────────────────────────────────────
+*.tsbuildinfo
+.cache/
+coverage/
+
+# ─── Logs ───────────────────────────────────────────────────────
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# ─── OS files ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ─── Editor / IDE ───────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── Misc ───────────────────────────────────────────────────────
+*.pem
